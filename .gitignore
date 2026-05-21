@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Environment variables (contains API keys)
+.env
+
+# Log files
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

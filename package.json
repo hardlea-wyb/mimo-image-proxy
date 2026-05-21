@@ -1,0 +1,10 @@
+{
+  "name": "mimo-proxy",
+  "version": "1.0.0",
+  "description": "API proxy for mimo models - auto-replaces images with text descriptions",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {}
+}
